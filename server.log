@@ -1,0 +1,8 @@
+[dotenv@17.2.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+Firebase credentials not found, using mock data
+Firebase credentials not found, using mock data
+🚀 Server running on http://localhost:3001
+📊 Health check: http://localhost:3001/api/health
+👥 Users API: http://localhost:3001/api/users
+📅 Reservations API: http://localhost:3001/api/reservations
+🎯 Services API: http://localhost:3001/api/services
